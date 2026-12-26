@@ -1,0 +1,24 @@
+# Objects, libraries and bundles
+obj/
+derived_src/
+*.app/
+*.framework/
+
+# Generated from the .cplist files
+/Examples/Applications/Ink/InkInfo.plist
+/Examples/Applications/SimpleEditor/SimpleEditorInfo.plist
+
+# LaTeX output
+*.aux
+*.dvi
+*.log
+*.pdf
+*.ps
+*.ps.gz
+*.toc
+
+# HTML output
+/Documentation/manual/
+/Documentation/manual.tar.gz
+/Documentation/Tutorials/Renaissance/Renaissance/
+/Documentation/Tutorials/Renaissance/Renaissance.tar.gz

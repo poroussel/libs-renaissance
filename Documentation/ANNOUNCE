@@ -72,17 +72,12 @@ because ... well because it's enough powerful and usable that it really
 makes no longer sense to keep it locked inside my laptop(s). :-)
 
 GNUstep Renaissance is free software (LGPL), and it's part of the GNUstep
-suite; it is available on gnustep's CVS, under
+suite.
 
- dev-libs/Renaissance
+[Note: the CVS instructions which were here are obsolete.  The sources are
+now at https://github.com/gnustep/libs-renaissance]
 
-I suppose the CVS command to get it should be something like 
-
-  cvs -d:pserver:anoncvs@subversions.gnu.org:/cvsroot/gnustep login
-
-  cvs -z3 -d:pserver:anoncvs@subversions.gnu.org:/cvsroot/gnustep co dev-libs/Renaissance
-
-If you want to try it out on Apple OSX, you need gnustep-make from CVS in
+If you want to try it out on Apple OSX, you need gnustep-make in
 order to compile GNUstep Renaissance from sources (you don't need it to
 use the framework, but I don't provide a binary distribution at the
 moment).  Full instructions inside Renaissance.

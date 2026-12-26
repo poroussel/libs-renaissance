@@ -46,8 +46,6 @@ PACKAGE_NAME = Renaissance
 # Keep the following in sync with Source/GNUmakefile
 VERSION = 0.9.0
 
-SVN_MODULE_NAME = renaissance
-SVN_BASE_URL = http://svn.gna.org/svn/gnustep/libs
 RELEASE_DIR = releases
 
 ifeq ($(FOUNDATION_LIB), apple)
