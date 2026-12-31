@@ -106,6 +106,10 @@
       }
   }
 
+  /* Make the entries use all the width of the form when it is resized;
+   * by default they keep their minimum size.  */
+  [platformObject setAutosizesCells: YES];
+
   return platformObject;
 }
 
