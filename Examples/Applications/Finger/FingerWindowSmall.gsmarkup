@@ -3,7 +3,7 @@
 
 <gsmarkup>
   <objects>
-    <window title="Finger.app" delegate="#NSOwner">
+    <window title="Finger.app" id="window" delegate="#NSOwner">
       <vbox>
 	<hbox>
 	  <form width="240" id="form">
@@ -45,6 +45,7 @@
   </objects>
   
   <connectors>
+    <outlet source="#NSOwner" target="#window" key="window" />
     <outlet source="#NSOwner" target="#stopButton" key="stopButton" />
     <outlet source="#NSOwner" target="#form" key="form" />
     <outlet source="#NSOwner" target="#text" key="text" />

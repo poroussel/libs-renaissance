@@ -1,3 +1,9 @@
+2027-01-02  Philippe Roussel <p.o.roussel@free.fr>
+
+	* FingerWindowBig.gsmarkup: Connect the window outlet, so that the
+	window title shows the running command.
+	* FingerWindowSmall.gsmarkup: Same change.
+
 2010-05-07  Nicola Pero  <nicola.pero@meta-innovation.com>
 
 	* main.m (main): Use [NSApp run] instead of NSApplicationMain()
